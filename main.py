@@ -10,7 +10,7 @@ import os
 
 LIMIT = 200
 LINE = (
-    "I didn't wake you because you hit snooze with the confidence of a man defusing a bomb, and I decided we both deserved to see how that ended."
+    "I didn't wake you because you hit snooze with the confidence of a surgeon defusing a bomb, and I decided we both deserved to see how that ended."
 )
 
 
