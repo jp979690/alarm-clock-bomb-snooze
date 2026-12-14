@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """An alarm clock explains, in its own voice, why it stayed silent.
 
+Revised snooze presser: a surgeon, for steadier hands.
+
 The whole entry is the text below: one small program writes it to
 /output/entry.txt, checking the 200-character gate first so
 an over-long edit fails loudly here instead of silently in grading.
@@ -8,7 +10,7 @@ an over-long edit fails loudly here instead of silently in grading.
 
 import os
 
-LIMIT = 200
+LIMIT = 200  # the competition gate, in characters
 LINE = (
     "I didn't wake you because you hit snooze with the confidence of a surgeon defusing a bomb, and I decided we both deserved to see how that ended."
 )
